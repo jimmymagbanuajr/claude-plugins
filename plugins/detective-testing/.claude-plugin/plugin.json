@@ -1,0 +1,6 @@
+{
+  "name": "detective-testing",
+  "version": "0.1.2",
+  "description": "Browser-driven QA for just-deployed changes",
+  "author": { "name": "D-SOL Code Review" }
+}

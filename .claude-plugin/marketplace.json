@@ -1,0 +1,12 @@
+{
+  "name": "dsol-team-plugins",
+  "description": "Internal Claude Code plugins for the D-SOL team",
+  "owner": { "name": "D-SOL Code Review" },
+  "plugins": [
+    {
+      "name": "detective-testing",
+      "source": "./plugins/detective-testing",
+      "description": "Browser QA: detective-testing method, page-lint sweep, fresh-eyes reviewer, and the evidence gate"
+    }
+  ]
+}

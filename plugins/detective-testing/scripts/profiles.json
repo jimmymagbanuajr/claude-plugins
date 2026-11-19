@@ -1,0 +1,11 @@
+{
+  "_comment": "Per-app defaults for page-lint, keyed by hostname. A profile fills whatever the command line did not set. `repo` (optional) lets `node page-lint.mjs <paths>` (no --base) resolve the base URL from the current working directory. darkClass = class toggled on <html>; darkAttr = attribute (name=value) for apps that do not use a class.",
+  "_howto": "Copy the example block below, replace the hostname key and values with YOUR app, and add one block per app/environment you test. Or skip this file entirely and pass --base <url> on the command line.",
+  "your-app.example.com": {
+    "app": "Your app — describe the environment (e.g. dev / staging)",
+    "repo": "C:/path/to/your/local/clone (optional)",
+    "loginUrl": "/login",
+    "loginSelectors": ["#email", "#password", "#btn-login"],
+    "darkClass": "dark"
+  }
+}

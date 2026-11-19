@@ -1,0 +1,13 @@
+{
+  "name": "claude-qa-tools",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic rendered-page linter used by Claude Code QA hooks/commands (user-level, shared by every repo).",
+  "scripts": {
+    "lint": "node page-lint.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
