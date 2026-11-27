@@ -2,6 +2,11 @@
 
 All notable changes to claude-plugins, newest first.
 
+## v0.1.3 - 2026-11-27
+
+### Other
+- Published a public GitHub mirror so teammates install with no account or token. Install source is now `https://github.com/jimmymagbanuajr/claude-plugins.git`. Updated the README and setup guide to the one-step, no-login install. The private Bitbucket repo stays as a backup.
+
 ## v0.1.2 - 2026-11-19
 
 ### Other
