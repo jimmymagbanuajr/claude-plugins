@@ -13,22 +13,12 @@ A browser-driven QA kit for checking a change after you deploy it. It bundles fo
 
 ---
 
-## Install (two steps, once)
+## Install (one step, no login)
 
-### 1. Let git remember your Bitbucket login
-
-Claude Code clones the plugin quietly and never asks for a password, so git needs your Bitbucket credentials cached first. In a normal terminal, run this once and sign in when asked (use a Bitbucket **app password**, not your account password):
+This marketplace is public, so there is no account, login, or access token to set up. Inside Claude Code, run:
 
 ```
-git ls-remote https://bitbucket.org/dsolcodereview/claude-plugins.git
-```
-
-You must be a member of the `dsol codereview` Bitbucket workspace. Ask to be added if that command says access denied.
-
-### 2. Install it inside Claude Code
-
-```
-/plugin marketplace add https://bitbucket.org/dsolcodereview/claude-plugins.git
+/plugin marketplace add https://github.com/jimmymagbanuajr/claude-plugins.git
 /plugin install detective-testing@dsol-team-plugins
 ```
 

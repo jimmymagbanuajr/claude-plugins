@@ -6,32 +6,16 @@ A Claude Code plugin with a browser-based QA toolkit:
 - an **evidence gate** (blocks a "it's fixed" claim unless a check actually ran),
 - an automated **page-lint** checker (console errors, broken layout, dark mode, cut-off text, missing translations, across phone/tablet/desktop).
 
-Do each step once. Steps 1–3 get you the method, the reviewer, and the gate. Step 4 adds the automated checker.
+Do each step once. Step 1 gets you the method, the reviewer, and the gate. Steps 2–3 add the browser tools and the automated checker.
 
 ---
 
-## 1. Get read access to the repo (one time)
+## 1. Install the plugin (inside Claude Code)
 
-You'll be sent a **read-only access token** separately (treat it like a password).
-
-In a terminal, run:
+No account, no login, no access token. The plugin lives in a public repository, so you just add it and install it:
 
 ```
-git ls-remote https://bitbucket.org/dsolcodereview/claude-plugins.git
-```
-
-When it asks:
-- **Username:** `x-token-auth`
-- **Password:** paste the access token
-
-Your computer remembers it after this. (If it lists a bunch of lines instead of asking, you're already set.)
-
----
-
-## 2. Install the plugin (inside Claude Code)
-
-```
-/plugin marketplace add https://bitbucket.org/dsolcodereview/claude-plugins.git
+/plugin marketplace add https://github.com/jimmymagbanuajr/claude-plugins.git
 /plugin install detective-testing@dsol-team-plugins
 ```
 
@@ -39,7 +23,7 @@ That's it. Check `/plugin` to see it listed. The method, the reviewer, and the e
 
 ---
 
-## 3. Connect Playwright (so the reviewer can drive a real browser)
+## 2. Connect Playwright (so the reviewer can drive a real browser)
 
 The fresh-eyes reviewer and the browser tests use a tool called the **Playwright MCP server**. Add it once, in a terminal:
 
@@ -57,7 +41,7 @@ npx playwright install chromium
 
 ---
 
-## 4. Set up the automated page checker — page-lint (optional, recommended)
+## 3. Set up the automated page checker — page-lint (optional, recommended)
 
 page-lint needs its own libraries, a browser, and your own test login.
 
@@ -82,7 +66,7 @@ Never put this file in any repo.
 
 ---
 
-## 5. How to use it
+## 4. How to use it
 
 - `/detective-testing:detective-testing <what you just deployed>` — runs the full QA method on a change.
 - `/detective-testing:qa-fresh-eyes <what changed>` — the independent reviewer on its own.
@@ -103,6 +87,6 @@ When the kit is updated, pull the new version with:
 
 ## Good to know
 
-- Keep the access token private. If it leaks, it gets replaced and you'll need the new one.
+- The repository is public, so anyone can read the plugin code. It contains no passwords, client names, or server addresses — only the tool code and placeholder examples. Your real test login stays in `~/.claude/qa/.env`, which is never part of the repo.
 - The kit works on your **dev / test** sites. It never does anything destructive on shared or live systems, and it never stores your passwords in the repo.
 - It's thorough on how things work and how they look in the browser. It is not a security scanner or a performance/load test, and it doesn't decide whether a feature is the right thing to build — that's still a person's call.
